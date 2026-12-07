@@ -1,6 +1,6 @@
 PROTOTIPE PROJECT UAS PEMROGRAMAN DASAR
 
-Aplikasi kuis belajar (Matematika dan Kosakata) berbasis Flask dengan penyimpanan SQLite.
+Aplikasi kuis belajar Matematika dan Kosakata berbasis Flask dengan penyimpanan SQLite.
 
 ## Demo Website
 https://bit.ly/Ribel
